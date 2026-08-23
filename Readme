@@ -1,10 +1,9 @@
 Life Expectancy Regression (WHO Data)
 
-Predicting life expectancy from health, economic, and social 
-indicators — and, more importantly, figuring out which factors actually drive it 
-and whether that story holds up once the data's structure is accounted for.
+Predicting life expectancy from health, economic, and social indicators — and trying to understand which factors actually contribute to it.
 
-
+Data Availabitly 
+The data ia available on WHO and United Nations website
 
 Results 
 
@@ -18,5 +17,3 @@ Regularized fixed-effects (Ridge/lasso)	    0.9484/0.949	                    che
 
 
 
-Data Availabitly 
-The data ia available on WHO and United Nations website
