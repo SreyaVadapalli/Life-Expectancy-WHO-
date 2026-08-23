@@ -1,0 +1,22 @@
+Life Expectancy Regression (WHO Data)
+
+Predicting life expectancy from health, economic, and social 
+indicators — and, more importantly, figuring out which factors actually drive it 
+and whether that story holds up once the data's structure is accounted for.
+
+
+
+Results 
+
+Model	                                    Test R²	                                What it adds
+Baseline Model (unscaled)                   0.5767	                            naive baseline — numerically unstable
+Baseline Model (scaled)	                    0.8084	                            linear baseline
+Ridge / Lasso	                            0.8184/0.8052                       regularization to handle collinearity
+Fixed-effects	                            0.9482	                            adds country identity (per-country intercepts)
+Regularized fixed-effects (Ridge/lasso)	    0.9484/0.949	                    checks the FE model for overfitting
+
+
+
+
+Data Availabitly 
+The data ia available on WHO and United Nations website
